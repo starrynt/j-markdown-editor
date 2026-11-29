@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.20/JMarkdownEditor-Setup-windows-x64-native-v0.57.20.exe"><strong>↓ 下载 Windows 版</strong></a>　·　
-  <a href="https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.5/JMarkdownEditor-android-arm64-v8a-v0.33.5.apk"><strong>↓ 下载 Android 版</strong></a>　·　
+  <a href="https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/JMarkdownEditor-android-arm64-v8a-v0.33.6.apk"><strong>↓ 下载 Android 版</strong></a>　·　
   <a href="#下载">所有下载</a>
 </p>
 
@@ -183,9 +183,9 @@
 | :--- | :--- | :--- |
 | Windows x64 · 安装版 | 0.57.20 | [下载 EXE ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.20/JMarkdownEditor-Setup-windows-x64-native-v0.57.20.exe) |
 | Windows x64 · 便携版 | 0.57.20 | [下载 ZIP ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.20/JMarkdownEditor-windows-x64-native-v0.57.20.zip) |
-| Android 8.0+ · arm64-v8a | 0.33.5 | [下载 APK ↓](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.5/JMarkdownEditor-android-arm64-v8a-v0.33.5.apk) |
+| Android 8.0+ · arm64-v8a | 0.33.6 | [下载 APK ↓](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/JMarkdownEditor-android-arm64-v8a-v0.33.6.apk) |
 
-[Windows SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.20/SHA256SUMS.txt)　·　[Android SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.5/SHA256SUMS.txt)　·　[全部版本与更新说明](https://github.com/starrynt/j-markdown-editor/releases)
+[Windows SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.20/SHA256SUMS.txt)　·　[Android SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/SHA256SUMS.txt)　·　[全部版本与更新说明](https://github.com/starrynt/j-markdown-editor/releases)
 
 Windows 便携版解压即可使用；安卓在手机浏览器下载后打开 APK，按系统提示允许该浏览器安装应用。
 
@@ -230,4 +230,4 @@ Windows 便携版解压即可使用；安卓在手机浏览器下载后打开 AP
 
 <sub>本仓库提供产品介绍、发布包和问题反馈，暂不包含应用源码。</sub>
 
-<!-- jmarkdown-readme:{"downloads":{"android":{"files":[{"name":"JMarkdownEditor-android-arm64-v8a-v0.33.5.apk","sha256":"f08478d5bd47603349c6014f56271471de560f390a90aebd56cfde233c331041","url":"https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.5/JMarkdownEditor-android-arm64-v8a-v0.33.5.apk"}],"version":"0.33.5"},"windows":{"files":[{"name":"JMarkdownEditor-Setup-windows-x64-native-v0.57.20.exe","sha256":"073250dbcdcffcf93422673a422c4031e17ba19cb84fb53e40f48aea1e041093","url":"https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.20/JMarkdownEditor-Setup-windows-x64-native-v0.57.20.exe"},{"name":"JMarkdownEditor-windows-x64-native-v0.57.20.zip","sha256":"0c6056d1339a897dfbd0cc8dcf727788d4ffd4b4bad50861f760282ae0845127","url":"https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.20/JMarkdownEditor-windows-x64-native-v0.57.20.zip"}],"version":"0.57.20"}},"schema":1} -->
+<!-- jmarkdown-readme:{"downloads":{"android":{"files":[{"name":"JMarkdownEditor-android-arm64-v8a-v0.33.6.apk","sha256":"8d8436bef5da379bbb7f54487b88ff5019e2ed5a77ad5cf8743af7874bc824b4","url":"https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/JMarkdownEditor-android-arm64-v8a-v0.33.6.apk"}],"version":"0.33.6"},"windows":{"files":[{"name":"JMarkdownEditor-Setup-windows-x64-native-v0.57.20.exe","sha256":"073250dbcdcffcf93422673a422c4031e17ba19cb84fb53e40f48aea1e041093","url":"https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.20/JMarkdownEditor-Setup-windows-x64-native-v0.57.20.exe"},{"name":"JMarkdownEditor-windows-x64-native-v0.57.20.zip","sha256":"0c6056d1339a897dfbd0cc8dcf727788d4ffd4b4bad50861f760282ae0845127","url":"https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.20/JMarkdownEditor-windows-x64-native-v0.57.20.zip"}],"version":"0.57.20"}},"schema":1} -->
