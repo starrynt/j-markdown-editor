@@ -1,11 +1,11 @@
 {
-  "version": "0.33.5",
+  "version": "0.33.6",
   "files": [
     {
-      "name": "JMarkdownEditor-android-arm64-v8a-v0.33.5.apk",
-      "sha256": "f08478d5bd47603349c6014f56271471de560f390a90aebd56cfde233c331041",
-      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.5/JMarkdownEditor-android-arm64-v8a-v0.33.5.apk"
+      "name": "JMarkdownEditor-android-arm64-v8a-v0.33.6.apk",
+      "sha256": "8d8436bef5da379bbb7f54487b88ff5019e2ed5a77ad5cf8743af7874bc824b4",
+      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/JMarkdownEditor-android-arm64-v8a-v0.33.6.apk"
     }
   ],
-  "build": 90
+  "build": 91
 }
