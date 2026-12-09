@@ -1,15 +1,15 @@
 {
-  "version": "0.57.28",
+  "version": "0.57.29",
   "files": [
     {
-      "name": "JMarkdownEditor-Setup-windows-x64-native-v0.57.28.exe",
-      "sha256": "364e7b1b84c0869d909bfa7b4e34841e48993187bae2b150c387f81874584c73",
-      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.28/JMarkdownEditor-Setup-windows-x64-native-v0.57.28.exe"
+      "name": "JMarkdownEditor-Setup-windows-x64-native-v0.57.29.exe",
+      "sha256": "a3ad147005fc5f16e8e2c62e80c9fb1a2eb5fb9ebe930124ef8bf3b7e996a955",
+      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.29/JMarkdownEditor-Setup-windows-x64-native-v0.57.29.exe"
     },
     {
-      "name": "JMarkdownEditor-windows-x64-native-v0.57.28.zip",
-      "sha256": "b1b50e511c923c38aa315568e14edc6f134cbecc77f7941e2c4295c6950c0c67",
-      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.28/JMarkdownEditor-windows-x64-native-v0.57.28.zip"
+      "name": "JMarkdownEditor-windows-x64-native-v0.57.29.zip",
+      "sha256": "0a03669a0d4a03f18dd2c87af8d5efda14b54901fc380c8e4f323ebf6c6c9857",
+      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.29/JMarkdownEditor-windows-x64-native-v0.57.29.zip"
     }
   ],
   "sources": [
@@ -21,12 +21,12 @@
     {
       "id": "github",
       "label": "GitHub",
-      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.28/{name}"
+      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.57.29/{name}"
     },
     {
       "id": "gitee",
       "label": "Gitee",
-      "url": "https://gitee.com/starry_one_night/j-markdown-editor/releases/download/v0.57.28/{name}"
+      "url": "https://gitee.com/starry_one_night/j-markdown-editor/releases/download/v0.57.29/{name}"
     }
   ]
 }
