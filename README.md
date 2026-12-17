@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/app.png" width="64" height="64" alt="JMarkdownEditor">
+  <img src="assets/app.png" width="64" height="64" alt="Jote">
 </p>
 
 <h1 align="center">所见即所得，<br>高性能原生 Markdown 编辑器</h1>
 
-<p align="center"><strong>JMarkdownEditor</strong> · 原生性能，专注写作</p>
+<p align="center"><strong>Jote</strong>（原 JMarkdownEditor） · 原生性能，专注写作</p>
 <p align="center">正文、源码、脑图自由切换。<br>从随手记录，到长篇创作。</p>
 
 <p align="center">
-  <a href="https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/Jote-Setup-windows-x64-native-v0.59.1.exe"><strong>↓ 下载 Windows 版</strong></a>　·　
+  <a href="https://markdown.wenlj.cn/"><strong>↓ 下载 Jote 桌面版</strong></a>　·　
   <a href="https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/JMarkdownEditor-android-arm64-v8a-v0.33.6.apk"><strong>↓ 下载 Android 版</strong></a>　·　
   <a href="#下载">所有下载</a>
 </p>
@@ -19,11 +19,11 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/jmarkdown-intro-poster.png">
-  <img src="assets/jmarkdown-intro.gif" width="100%" alt="JMarkdownEditor 功能示意：原生长文档编辑、所见即所得、分栏和表格操作">
+  <img src="assets/jmarkdown-intro.gif" width="100%" alt="Jote 功能示意：原生长文档编辑、所见即所得、分栏和表格操作">
 </picture>
 
 <p align="center"><sub>编辑与排版功能示意，非软件录屏。</sub></p>
-<p align="center"><strong>Windows · Android</strong>　／　本地文件，标准 Markdown　／　无需账号，打开就写</p>
+<p align="center"><strong>Windows · macOS · Linux · Android</strong>　／　本地文件，标准 Markdown　／　无需账号，打开就写</p>
 
 ---
 
@@ -177,17 +177,20 @@
 
 ### 想法落笔，让内容自由生长。
 
-选择适合你的平台，继续写下去。以下安装包均直接从 **GitHub Releases** 下载。
+[官网下载](https://markdown.wenlj.cn/)会自动识别平台并选择下载源；也可以在[本仓库 Releases](https://github.com/starrynt/j-markdown-editor/releases)查看安装包和更新说明。
 
 | 平台 | 版本 | 安装包 |
 | :--- | :--- | :--- |
 | Windows x64 · 安装版 | 0.59.1 | [下载 EXE ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/Jote-Setup-windows-x64-native-v0.59.1.exe) |
 | Windows x64 · 便携版 | 0.59.1 | [下载 ZIP ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/Jote-windows-x64-native-v0.59.1.zip) |
+| macOS · Apple Silicon（arm64） | 桌面版 | [下载 DMG](https://markdown.wenlj.cn/) · [Releases](https://github.com/starrynt/j-markdown-editor/releases) |
+| Linux x86-64 · Debian 13 | 桌面版 | [下载 DEB](https://markdown.wenlj.cn/) · [Releases](https://github.com/starrynt/j-markdown-editor/releases) |
+| Linux x86-64 · Fedora 45 | 桌面版 | [下载 RPM](https://markdown.wenlj.cn/) · [Releases](https://github.com/starrynt/j-markdown-editor/releases) |
 | Android 8.0+ · arm64-v8a | 0.33.6 | [下载 APK ↓](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/JMarkdownEditor-android-arm64-v8a-v0.33.6.apk) |
 
-[Windows SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/SHA256SUMS.txt)　·　[Android SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/SHA256SUMS.txt)　·　[全部版本与更新说明](https://github.com/starrynt/j-markdown-editor/releases)
+[桌面版 SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/SHA256SUMS.txt)　·　[Android SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/SHA256SUMS.txt)　·　[全部版本与更新说明](https://github.com/starrynt/j-markdown-editor/releases)
 
-Windows 便携版解压即可使用；安卓在手机浏览器下载后打开 APK，按系统提示允许该浏览器安装应用。
+Windows 便携版解压即可使用。macOS 打开 DMG 后，将 Jote 拖到「应用程序」；首次打开如被系统拦截，请先核对来源与校验值，再查看官网的 macOS 安装提示。安卓在手机浏览器下载后打开 APK，按系统提示允许该浏览器安装应用。
 
 ## 常见问题
 
@@ -203,7 +206,7 @@ Windows 便携版解压即可使用；安卓在手机浏览器下载后打开 AP
 
 <details><summary>导出会保留全部效果吗？</summary><p>支持 PDF、Word 和 HTML，表格、图片及已支持的公式和图表可随文档导出。Word 使用文档样式重建布局，不保证与屏幕逐像素一致；不同阅读软件的显示也可能有差别。</p></details>
 
-<details><summary>支持哪些系统？</summary><p>提供 Windows x64 安装版、便携版，以及 Android 8.0+ 安卓版。<a href="#安卓版">查看安卓版介绍与下载</a>。</p></details>
+<details><summary>支持哪些系统？</summary><p>桌面版提供 Windows x64、macOS Apple Silicon（不含 Intel 版）及 Linux x86-64（Debian 13、Fedora 45）；另有 Android 8.0+ arm64 版。<a href="#安卓版">查看安卓版介绍与下载</a>。</p></details>
 
 <details><summary>下载时提示“不常下载”怎么办？</summary>
       <p>这是 Edge SmartScreen 的下载信誉提示，不等于已检测出病毒。当前官网安装包和便携包中的程序尚未配置受信任的代码签名，新版本也可能缺少足够的下载信誉。</p>
@@ -225,7 +228,7 @@ Windows 便携版解压即可使用；安卓在手机浏览器下载后打开 AP
 
 ---
 
-<p align="center"><strong>JMarkdownEditor</strong> · 本地文件，标准 Markdown</p>
+<p align="center"><strong>Jote</strong> · 本地文件，标准 Markdown</p>
 <p align="center"><a href="https://markdown.wenlj.cn/">产品官网</a>　·　<a href="https://markdown.wenlj.cn/privacy.html">隐私说明</a>　·　<a href="https://github.com/starrynt/j-markdown-editor/issues">反馈问题 ↗</a>　·　<a href="https://wenlj.cn/">JayWorks ↗</a></p>
 
 <sub>本仓库提供产品介绍、发布包和问题反馈，暂不包含应用源码。</sub>
