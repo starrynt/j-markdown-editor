@@ -12,7 +12,7 @@
 
 <p align="center" class="brand-meta"><a href="https://markdown.wenlj.cn/">官网</a> · <a href="https://github.com/starrynt/j-markdown-editor/issues">反馈 ↗</a> <span aria-hidden="true">·</span> 桌面与 Android · 标准 Markdown</p>
 
-<p align="center" class="brand-download"><a href="#下载" aria-label="下载 Jote"><img src="assets/download-jote-zh.svg" width="288" height="72" alt="下载 Jote · Windows · macOS · Linux · Android" /></a></p>
+<p align="center" class="brand-download"><a href="#下载" aria-label="下载 Jote"><img src="assets/download-jote-white-zh.svg" width="288" height="72" alt="下载 Jote · Windows · macOS · Linux · Android" /></a></p>
 
 <div align="center">
 
@@ -355,7 +355,7 @@ MADE FOR YOUR PHONE
 
 <p align="center" class="brand-meta"><a href="https://markdown.wenlj.cn/">Website</a> · <a href="https://github.com/starrynt/j-markdown-editor/issues">Feedback ↗</a> <span aria-hidden="true">·</span> Desktop &amp; Android · Standard Markdown</p>
 
-<p align="center" class="brand-download"><a href="#downloads" aria-label="Download Jote"><img src="assets/download-jote-en.svg" width="288" height="72" alt="Download Jote · Windows · macOS · Linux · Android" /></a></p>
+<p align="center" class="brand-download"><a href="#downloads" aria-label="Download Jote"><img src="assets/download-jote-white-en.svg" width="288" height="72" alt="Download Jote · Windows · macOS · Linux · Android" /></a></p>
 
 <div align="center">
 
