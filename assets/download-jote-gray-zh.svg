@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="72" viewBox="0 0 288 72" role="img" aria-label="下载Jote: Windows, macOS, Linux, Android">
+  <rect x="1" y="1" width="286" height="70" rx="14" fill="#50535a" stroke="#72757d" stroke-width="1.5"/>
+  <g transform="translate(90.2 17)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1v11M3.4 7.5 8 12l4.6-4.5M1 16h14"/></g>
+  <text x="114.2" y="33" fill="#ffffff" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="21" font-weight="700">下载Jote</text>
+  <text x="144" y="52" text-anchor="middle" fill="#f4f4f5" font-family="Segoe UI, Arial, sans-serif" font-size="12">Windows · macOS · Linux · Android</text>
+</svg>
