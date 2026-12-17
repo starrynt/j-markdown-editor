@@ -353,7 +353,7 @@ MADE FOR YOUR PHONE
 
 <p align="center" class="brand-language"><a href="#readme-zh">简体中文</a> · <strong>English</strong></p>
 
-<p align="center" class="brand-meta"><a href="https://markdown.wenlj.cn/">Website</a> · <a href="https://github.com/starrynt/j-markdown-editor/issues">Feedback ↗</a> <span aria-hidden="true">·</span> Desktop &amp; Android · Standard Markdown</p>
+<p align="center" class="brand-meta"><a href="https://markdown.wenlj.cn/">Website</a> · <a href="https://github.com/starrynt/j-markdown-editor/issues">Feedback ↗</a> <span aria-hidden="true">
 
 <p align="center" class="brand-download"><a href="#downloads" aria-label="Download Jote"><img src="assets/download-jote-gray-en.svg" width="288" height="72" alt="Download Jote · Windows · macOS · Linux · Android" /></a></p>
 
