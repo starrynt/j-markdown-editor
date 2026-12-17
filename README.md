@@ -10,7 +10,7 @@
 <p align="center"><a href="#下载"><strong>↓ 下载</strong></a></p>
 
 <p align="center">
-  <a href="#编辑体验">编辑体验</a>　·　<a href="#文档脑图">文档脑图</a>　·　<a href="#公式与图表">公式与图表</a>　·　<a href="#安卓版">安卓版</a>　·　<a href="#常见问题">常见问题</a>　·　<a href="https://github.com/starrynt/j-markdown-editor/issues">反馈 ↗</a>
+  <a href="#编辑体验">编辑体验</a>　·　<a href="#文档脑图">文档脑图</a>　·　<a href="#公式与图表">公式与图表</a>　·　<a href="#常见问题">常见问题</a>　·　<a href="https://github.com/starrynt/j-markdown-editor/issues">反馈 ↗</a>
 </p>
 
 <picture>
