@@ -16,7 +16,7 @@
 
 <div align="center">
 
-<img src="assets/jote-hero.webp" alt="Jote 桌面编辑器" width="960">
+<img src="assets/jote-hero.webp" alt="Jote 桌面编辑器" width="960" height="629">
 
 Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无需账号，打开就写
 
@@ -29,7 +29,7 @@ Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无�
 | 原生桌面性能 | 超长文档照常编辑 | 便携版依然小巧 |
 | 编辑与渲染直接运行在本机。 | 按需加载，输入、滚动与查找保持响应。 | 体积小巧，公式与图表离线可用。 |
 
-<p align="center"><img src="assets/jote-performance-zh.webp" alt="Ubuntu 24.04：100 万行 Markdown 的四项编辑器检查均通过" width="960"></p>
+<p align="center"><img src="assets/jote-performance-zh.webp" alt="Ubuntu 24.04：100 万行 Markdown 的四项编辑器检查均通过" width="960" height="323"></p>
 
 <sub>Ubuntu 24.04 上实测 100 万行生成文档：打开与局部编辑、跨缓存滚动、跳转和键盘导航、列表续行对齐。不是跨设备速度承诺。</sub>
 
@@ -43,7 +43,7 @@ Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无�
 
 切换模式保留光标，继续编辑不迷路。
 
-![同一份文档的正文和 Markdown 源码分栏](assets/jote-source-comparison.webp)
+<p align="center"><img src="assets/jote-source-comparison.webp" alt="同一份文档的正文和 Markdown 源码分栏" width="960" height="629"></p>
 
 `### 像代码编辑器一样分栏`
 
@@ -51,7 +51,7 @@ Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无�
 
 分栏对照文档，光标与滚动同步。
 
-![Jote 分栏显示两个文档](assets/jote-split-panes.webp)
+<p align="center"><img src="assets/jote-split-panes.webp" alt="Jote 分栏显示两个文档" width="960" height="629"></p>
 
 <sub>左侧是写作草稿，右侧是项目提纲。</sub>
 
@@ -61,7 +61,7 @@ Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无�
 
 点击录入，快捷增删行列、调整对齐。
 
-![正文表格上方的行列和对齐工具](assets/jote-table-tools.webp)
+<p align="center"><img src="assets/jote-table-tools.webp" alt="正文表格上方的行列和对齐工具" width="960" height="629"></p>
 
 03 / DOCUMENT MIND MAP · 桌面版
 
@@ -69,7 +69,7 @@ Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无�
 
 标题自动生成脑图，拖动节点即可整理章节。正文与脑图共用一份 Markdown。
 
-![Jote 按标题生成的文档脑图](assets/jote-document-mindmap.webp)
+<p align="center"><img src="assets/jote-document-mindmap.webp" alt="Jote 按标题生成的文档脑图" width="960" height="629"></p>
 
 卡片 / 最小模式 · 章节拖拽 · 键盘构思 · 大纲同步
 
@@ -87,7 +87,7 @@ LaTeX 独立编辑器
 
 搜索与收藏 · 最近使用 · Tab 占位导航
 
-<img src="assets/jote-formula-illustration.webp" alt="Jote 的 LaTeX 公式" width="960">
+<img src="assets/jote-formula-illustration.webp" alt="Jote 的 LaTeX 公式" width="772" height="572">
 
 <sub>左侧是 LaTeX 源码，右侧是渲染后的公式。</sub>
 
@@ -99,11 +99,11 @@ Mermaid 独立编辑器
 
 源码高亮与补全 · 实时预览 · 滚轮直接缩放
 
-<img src="assets/jote-mermaid-illustration.webp" alt="Jote 的 Mermaid 流程图" width="960">
+<img src="assets/jote-mermaid-illustration.webp" alt="Jote 的 Mermaid 流程图" width="772" height="572">
 
 <sub>左侧是 Mermaid 源码，右侧是流程图预览与缩放按钮。</sub>
 
-<img src="assets/jote-mindmap-illustration.webp" alt="Jote 的 Mermaid 思维导图编辑器" width="960">
+<img src="assets/jote-mindmap-illustration.webp" alt="Jote 的 Mermaid 思维导图编辑器" width="772" height="572">
 
 Mermaid 思维导图实拍（图表编辑） · Tab 新增子项，Enter 新增同级项，F2 改名
 
@@ -122,7 +122,7 @@ Mermaid 思维导图实拍（图表编辑） · Tab 新增子项，Enter 新增�
 - 读取文档与执行操作需经批准。
 - 可连接搜索服务，获取参考来源。
 
-<p align="center"><img src="assets/jote-ai-revision-zh.webp" alt="Jote 的选区改写预览和保留、还原操作" width="960"></p>
+<p align="center"><img src="assets/jote-ai-revision-zh.webp" alt="Jote 的选区改写预览和保留、还原操作" width="960" height="480"></p>
 
 <sub>Jote 实际界面。使用本地演示回复展示选区改写流程，未调用在线模型。</sub>
 
@@ -141,7 +141,7 @@ YOUR FILES / YOUR CLOUD
 - 缓存、离线与云端模式分别设置。
 - 同步异常保留本机修改，文件状态清晰可见。
 
-<p align="center"><img src="assets/jote-cloud-workspace-zh.webp" alt="Jote 云盘工作区的文件树、文件状态及正在编辑的文档" width="960"></p>
+<p align="center"><img src="assets/jote-cloud-workspace-zh.webp" alt="Jote 云盘工作区的文件树、文件状态及正在编辑的文档" width="960" height="596"></p>
 
 <sub>Jote 实际界面。示例云盘使用本地测试服务与演示文件，不含真实账号或个人资料。</sub>
 
@@ -163,7 +163,7 @@ YOUR FILES / YOUR CLOUD
 
 调整字体、颜色与留白，保存自己的风格。
 
-<img src="assets/jote-theme-illustration.webp" alt="Jote 文档风格编辑器" width="960">
+<img src="assets/jote-theme-illustration.webp" alt="Jote 文档风格编辑器" width="772" height="572">
 
 <sub>「简洁默认」的字体、颜色设置，右侧实时预览。</sub>
 
@@ -281,7 +281,7 @@ YOUR MARKDOWN · ON ANDROID
 
 Android 8.0 及以上 · 建议保持 Android System WebView 最新
 
-<img src="assets/jote-android-editor.webp" alt="Jote Android 正文编辑界面" width="320">
+<img src="assets/jote-android-editor.webp" alt="Jote Android 正文编辑界面" width="320" height="712">
 
 实际应用界面 · 浅色主题
 
@@ -359,7 +359,7 @@ MADE FOR YOUR PHONE
 
 <div align="center">
 
-<img src="assets/jote-hero.webp" alt="Jote desktop editor" width="960">
+<img src="assets/jote-hero.webp" alt="Jote desktop editor" width="960" height="629">
 
 Windows · macOS · Linux · Android ／ Local files, standard Markdown ／ Start writing without an account
 
@@ -372,7 +372,7 @@ Windows · macOS · Linux · Android ／ Local files, standard Markdown ／ Star
 | Native desktop performance | Edit very large documents | Compact portable edition |
 | Editing and rendering run on your device. | On-demand loading keeps typing, scrolling, and search responsive. | Formulas and diagrams work offline in a compact package. |
 
-<p align="center"><img src="assets/jote-performance-en.webp" alt="Ubuntu 24.04: four editor checks passed on one million lines of Markdown" width="960"></p>
+<p align="center"><img src="assets/jote-performance-en.webp" alt="Ubuntu 24.04: four editor checks passed on one million lines of Markdown" width="960" height="323"></p>
 
 <sub>Verified on a generated one-million-line document on Ubuntu 24.04: opening and editing, scrolling across caches, jump and keyboard navigation, and list alignment. Results are not a performance guarantee.</sub>
 
@@ -386,7 +386,7 @@ Windows · macOS · Linux · Android ／ Local files, standard Markdown ／ Star
 
 Your cursor stays where you left it when switching modes.
 
-![The same document in rendered and source panes](assets/jote-source-comparison.webp)
+<p align="center"><img src="assets/jote-source-comparison.webp" alt="The same document in rendered and source panes" width="960" height="629"></p>
 
 `### Split panes like a code editor`
 
@@ -394,7 +394,7 @@ Your cursor stays where you left it when switching modes.
 
 Compare documents in split panes with synchronized cursors and scrolling.
 
-![Two documents in Jote split panes](assets/jote-split-panes.webp)
+<p align="center"><img src="assets/jote-split-panes.webp" alt="Two documents in Jote split panes" width="960" height="629"></p>
 
 <sub>Draft and outline open side by side.</sub>
 
@@ -404,7 +404,7 @@ Compare documents in split panes with synchronized cursors and scrolling.
 
 Click a cell to type, and use shortcuts to add, delete, or align rows and columns.
 
-![The table toolbar displayed above a Markdown table](assets/jote-table-tools.webp)
+<p align="center"><img src="assets/jote-table-tools.webp" alt="The table toolbar displayed above a Markdown table" width="960" height="629"></p>
 
 03 / DOCUMENT MIND MAP · DESKTOP
 
@@ -412,7 +412,7 @@ Click a cell to type, and use shortcuts to add, delete, or align rows and column
 
 Headings generate a mind map. Drag nodes to rearrange sections. Both views edit the same Markdown document.
 
-![Jote document map generated from headings](assets/jote-document-mindmap.webp)
+<p align="center"><img src="assets/jote-document-mindmap.webp" alt="Jote document map generated from headings" width="960" height="629"></p>
 
 Card and minimal modes · Drag sections · Keyboard navigation · Outline sync
 
@@ -430,7 +430,7 @@ Edit formula structures with synchronized source and preview.
 
 Search and favorites · Recently used · Tab through placeholders
 
-<img src="assets/jote-formula-illustration.webp" alt="LaTeX equations in Jote" width="960">
+<img src="assets/jote-formula-illustration.webp" alt="LaTeX equations in Jote" width="772" height="572">
 
 <sub>LaTeX source on the left; the rendered formula on the right.</sub>
 
@@ -442,11 +442,11 @@ Start with templates, rename nodes, connect them, and work with the keyboard.
 
 Source highlighting and completion · Live preview · Scroll to zoom
 
-<img src="assets/jote-mermaid-illustration.webp" alt="A Mermaid flowchart in Jote" width="960">
+<img src="assets/jote-mermaid-illustration.webp" alt="A Mermaid flowchart in Jote" width="772" height="572">
 
 <sub>Mermaid source on the left; the diagram and zoom controls on the right.</sub>
 
-<img src="assets/jote-mindmap-illustration.webp" alt="The Mermaid mind map editor in Jote" width="960">
+<img src="assets/jote-mindmap-illustration.webp" alt="The Mermaid mind map editor in Jote" width="772" height="572">
 
 Mermaid mind map screenshot · Tab adds a child, Enter adds a sibling, F2 renames
 
@@ -465,7 +465,7 @@ Select text and press `Ctrl` + `J` to preview a revision. Keep it, revert it, or
 - Reading documents and performing actions require approval.
 - Connect a search service to retrieve references.
 
-<p align="center"><img src="assets/jote-ai-revision-en.webp" alt="Jote&#x27;s selection-revision preview with keep and revert controls" width="960"></p>
+<p align="center"><img src="assets/jote-ai-revision-en.webp" alt="Jote&#x27;s selection-revision preview with keep and revert controls" width="960" height="480"></p>
 
 <sub>Actual Jote interface. A local demo response shows the selection-revision workflow; no online model was called.</sub>
 
@@ -484,7 +484,7 @@ Manage Nextcloud, WebDAV, SMB, and local files in one place.
 - Configure cached, offline, and cloud-only modes separately.
 - Sync issues preserve local changes and display file status.
 
-<p align="center"><img src="assets/jote-cloud-workspace-en.webp" alt="Jote&#x27;s cloud workspace with the file tree, state icons, and open document" width="960"></p>
+<p align="center"><img src="assets/jote-cloud-workspace-en.webp" alt="Jote&#x27;s cloud workspace with the file tree, state icons, and open document" width="960" height="596"></p>
 
 <sub>Actual Jote interface. The example uses a local test service and sample files, not a real account or personal data.</sub>
 
@@ -506,7 +506,7 @@ Export to PDF, Word, or a self-contained HTML file.
 
 Set fonts, colors, and margins, and save your own styles.
 
-<img src="assets/jote-theme-illustration.webp" alt="Jote document style editor" width="960">
+<img src="assets/jote-theme-illustration.webp" alt="Jote document style editor" width="772" height="572">
 
 <sub>Default style: font, color, and live preview.</sub>
 
@@ -624,7 +624,7 @@ WYSIWYG · Formulas / Mermaid · WebDAV / Nextcloud · SMB network shares · Thr
 
 Android 8.0 or later · Keep Android System WebView up to date
 
-<img src="assets/jote-android-editor.webp" alt="Jote Android editor" width="320">
+<img src="assets/jote-android-editor.webp" alt="Jote Android editor" width="320" height="712">
 
 Android editor screenshot
 
