@@ -183,9 +183,9 @@
 | :--- | :--- | :--- |
 | Windows x64 · 安装版 | 0.59.1 | [下载 EXE ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/Jote-Setup-windows-x64-native-v0.59.1.exe) |
 | Windows x64 · 便携版 | 0.59.1 | [下载 ZIP ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/Jote-windows-x64-native-v0.59.1.zip) |
-| macOS · Apple Silicon（arm64） | 桌面版 | [下载 DMG](https://markdown.wenlj.cn/) · [Releases](https://github.com/starrynt/j-markdown-editor/releases) |
-| Linux x86-64 · Debian 13 | 桌面版 | [下载 DEB](https://markdown.wenlj.cn/) · [Releases](https://github.com/starrynt/j-markdown-editor/releases) |
-| Linux x86-64 · Fedora 45 | 桌面版 | [下载 RPM](https://markdown.wenlj.cn/) · [Releases](https://github.com/starrynt/j-markdown-editor/releases) |
+| macOS · Apple Silicon（arm64） | 0.59.1 | [下载 DMG ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/Jote-Setup-macos-arm64-native-v0.59.1.dmg) |
+| Linux x86-64 · Debian 13 | 0.59.1 | [下载 DEB ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/Jote-linux-debian-ubuntu-x64-v0.59.1.deb) |
+| Linux x86-64 · Fedora 45 | 0.59.1 | [下载 RPM ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/Jote-linux-fedora45-x64-v0.59.1.rpm) |
 | Android 8.0+ · arm64-v8a | 0.33.6 | [下载 APK ↓](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/JMarkdownEditor-android-arm64-v8a-v0.33.6.apk) |
 
 [桌面版 SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/SHA256SUMS.txt)　·　[Android SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/SHA256SUMS.txt)　·　[全部版本与更新说明](https://github.com/starrynt/j-markdown-editor/releases)
