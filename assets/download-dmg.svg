@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="24" viewBox="0 0 135 24">
+  <title>DMG · Apple Silicon</title>
+  <rect width="135" height="24" rx="4" fill="#444b54"/>
+  <path d="M4 0h40v24H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Z" fill="#414851"/>
+  <g fill="#fff" font-family="system-ui,Segoe UI,sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <text x="22" y="16">DMG</text>
+    <text x="89.5" y="16">Apple Silicon</text>
+  </g>
+</svg>

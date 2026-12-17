@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="24" viewBox="0 0 136 24">
+  <title>DEB · Debian 13 x64</title>
+  <rect width="136" height="24" rx="4" fill="#9e1644"/>
+  <path d="M4 0h39v24H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Z" fill="#414851"/>
+  <g fill="#fff" font-family="system-ui,Segoe UI,sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <text x="21.5" y="16">DEB</text>
+    <text x="89.5" y="16">Debian 13 x64</text>
+  </g>
+</svg>

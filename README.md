@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/app.png" width="64" height="64" alt="Jote">
+  <img src="assets/app-desktop.png" width="64" height="64" alt="Jote">
 </p>
 
 <h1 align="center">所见即所得，<br>高性能原生 Markdown 编辑器</h1>
@@ -7,11 +7,7 @@
 <p align="center"><strong>Jote</strong>（原 JMarkdownEditor） · 原生性能，专注写作</p>
 <p align="center">正文、源码、脑图自由切换。<br>从随手记录，到长篇创作。</p>
 
-<p align="center">
-  <a href="https://markdown.wenlj.cn/"><strong>↓ 下载 Jote 桌面版</strong></a>　·　
-  <a href="https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/JMarkdownEditor-android-arm64-v8a-v0.33.6.apk"><strong>↓ 下载 Android 版</strong></a>　·　
-  <a href="#下载">所有下载</a>
-</p>
+<p align="center"><a href="#下载"><strong>↓ 下载</strong></a></p>
 
 <p align="center">
   <a href="#编辑体验">编辑体验</a>　·　<a href="#文档脑图">文档脑图</a>　·　<a href="#公式与图表">公式与图表</a>　·　<a href="#安卓版">安卓版</a>　·　<a href="#常见问题">常见问题</a>　·　<a href="https://github.com/starrynt/j-markdown-editor/issues">反馈 ↗</a>
@@ -179,14 +175,16 @@
 
 [官网下载](https://markdown.wenlj.cn/)会自动识别平台并选择下载源；也可以在[本仓库 Releases](https://github.com/starrynt/j-markdown-editor/releases)查看安装包和更新说明。
 
-| 平台 | 版本 | 安装包 |
-| :--- | :--- | :--- |
-| Windows x64 · 安装版 | 0.59.2 | [下载 EXE ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-Setup-windows-x64-native-v0.59.2.exe) |
-| Windows x64 · 便携版 | 0.59.2 | [下载 ZIP ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-windows-x64-native-v0.59.2.zip) |
-| macOS · Apple Silicon（arm64） | 0.59.2 | [下载 DMG ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-Setup-macos-arm64-native-v0.59.2.dmg) |
-| Linux x86-64 · Debian 13 | 0.59.2 | [下载 DEB ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-linux-debian-ubuntu-x64-v0.59.2.deb) |
-| Linux x86-64 · Fedora 45 | 0.59.2 | [下载 RPM ↓](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-linux-fedora45-x64-v0.59.2.rpm) |
-| Android 8.0+ · arm64-v8a | 0.33.6 | [下载 APK ↓](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/JMarkdownEditor-android-arm64-v8a-v0.33.6.apk) |
+<!-- jote-download-table:zh -->
+
+| 系统 | 下载 |
+| :--- | :--- |
+| **Windows**<br><sub>v0.59.2</sub> | [![安装版 · x64](assets/download-exe.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-Setup-windows-x64-native-v0.59.2.exe)<br>[![便携版 · x64](assets/download-zip.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-windows-x64-native-v0.59.2.zip) |
+| **macOS**<br><sub>v0.59.2</sub> | [![DMG · Apple Silicon](assets/download-dmg.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-Setup-macos-arm64-native-v0.59.2.dmg) |
+| **Linux**<br><sub>v0.59.2</sub> | [![DEB · Debian 13 x64](assets/download-deb.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-linux-debian-ubuntu-x64-v0.59.2.deb)<br>[![RPM · Fedora 45 x64](assets/download-rpm.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-linux-fedora45-x64-v0.59.2.rpm) |
+| **Android**<br><sub>v0.33.6</sub> | [![APK · arm64-v8a (Android 8.0+)](assets/download-apk.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/JMarkdownEditor-android-arm64-v8a-v0.33.6.apk) |
+
+<!-- /jote-download-table -->
 
 [桌面版 SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/SHA256SUMS.txt)　·　[Android SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.33.6/SHA256SUMS.txt)　·　[全部版本与更新说明](https://github.com/starrynt/j-markdown-editor/releases)
 
