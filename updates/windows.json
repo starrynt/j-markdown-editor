@@ -1,21 +1,21 @@
 {
-  "version": "0.59.1",
+  "version": "0.59.2",
   "files": [
     {
-      "name": "Jote-Setup-windows-x64-native-v0.59.1.exe",
-      "sha256": "a3aa28649937c2e7b0a6db5b254cf880c9f748ea3d4f0e7fc2e3152d84c83d39",
-      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/Jote-Setup-windows-x64-native-v0.59.1.exe"
+      "name": "Jote-Setup-windows-x64-native-v0.59.2.exe",
+      "sha256": "378a1b8554ea370abd79af0128fd2822441d3ff85da07160bc72708d890a9eee",
+      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-Setup-windows-x64-native-v0.59.2.exe"
     },
     {
-      "name": "Jote-windows-x64-native-v0.59.1.zip",
-      "sha256": "0ec6f2fd7debea596d2d96ff8a02d36a29a4fcc344d5936c0d25e736ff46d49d",
-      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/Jote-windows-x64-native-v0.59.1.zip"
+      "name": "Jote-windows-x64-native-v0.59.2.zip",
+      "sha256": "e200fd59144988d119475e6fbd63c607498bc4416974f537e6027af28543ce72",
+      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/Jote-windows-x64-native-v0.59.2.zip"
     },
     {
-      "name": "JMarkdownEditor-Setup-windows-x64-native-v0.59.1.exe",
-      "sha256": "a3aa28649937c2e7b0a6db5b254cf880c9f748ea3d4f0e7fc2e3152d84c83d39",
-      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/JMarkdownEditor-Setup-windows-x64-native-v0.59.1.exe",
-      "compatibilityAliasFor": "Jote-Setup-windows-x64-native-v0.59.1.exe"
+      "name": "JMarkdownEditor-Setup-windows-x64-native-v0.59.2.exe",
+      "sha256": "378a1b8554ea370abd79af0128fd2822441d3ff85da07160bc72708d890a9eee",
+      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/JMarkdownEditor-Setup-windows-x64-native-v0.59.2.exe",
+      "compatibilityAliasFor": "Jote-Setup-windows-x64-native-v0.59.2.exe"
     }
   ],
   "sources": [
@@ -27,12 +27,12 @@
     {
       "id": "github",
       "label": "GitHub",
-      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.1/{name}"
+      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/v0.59.2/{name}"
     },
     {
       "id": "gitee",
       "label": "Gitee",
-      "url": "https://gitee.com/starry_one_night/j-markdown-editor/releases/download/v0.59.1/{name}"
+      "url": "https://gitee.com/starry_one_night/j-markdown-editor/releases/download/v0.59.2/{name}"
     }
   ]
 }
