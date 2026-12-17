@@ -10,7 +10,7 @@
 
 <p align="center" class="brand-language"><strong>简体中文</strong> · <a href="#readme-en">English</a></p>
 
-<p align="center" class="brand-meta"><a href="https://markdown.wenlj.cn/">官网</a> · <a href="https://github.com/starrynt/j-markdown-editor/issues">反馈 ↗</a> <span aria-hidden="true">·</span> 桌面与 Android · 标准 Markdown</p>
+<p align="center" class="brand-meta"><a href="https://markdown.wenlj.cn/">官网</a> · <a href="https://github.com/starrynt/j-markdown-editor/issues">反馈 ↗</a> <span aria-hidden="true">
 
 <p align="center" class="brand-download"><a href="#下载" aria-label="下载 Jote"><img src="assets/download-jote-gray-zh.svg" width="288" height="72" alt="下载 Jote · Windows · macOS · Linux · Android" /></a></p>
 
