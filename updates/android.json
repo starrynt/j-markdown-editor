@@ -1,11 +1,11 @@
 {
-  "version": "0.34.0",
+  "version": "0.34.1",
   "files": [
     {
-      "name": "JMarkdownEditor-android-arm64-v8a-v0.34.0.apk",
-      "sha256": "7dfc2982949e0b23de3a2e8a4852d23b6f51117c9d3313ab4d75d5a595b6814a",
-      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.0/JMarkdownEditor-android-arm64-v8a-v0.34.0.apk"
+      "name": "Jote-android-arm64-v8a-v0.34.1.apk",
+      "sha256": "fa38e355f852da80b587db05844665bb163080ceafb18a145960861343dabd24",
+      "url": "https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/Jote-android-arm64-v8a-v0.34.1.apk"
     }
   ],
-  "build": 93
+  "build": 94
 }
