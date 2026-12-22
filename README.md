@@ -237,7 +237,7 @@ YOUR FILES / YOUR CLOUD
 
 这是 Edge SmartScreen 的下载信誉提示，不等于已检测出病毒。当前官网安装包和便携包中的程序尚未配置受信任的代码签名，新版本也可能缺少足够的下载信誉。
 
-1. 确认从本仓库的 GitHub Releases 下载，并核对下方 [SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/SHA256SUMS.txt)；校验值一致仅说明文件与发布包一致。
+1. 确认从本仓库的 GitHub Releases 下载，并核对下方 [SHA-256 校验清单](https://github.com/starrynt/j-markdown-editor/releases/download/v0.62.0/SHA256SUMS.txt)；校验值一致仅说明文件与发布包一致。
 2. 确认来源并决定继续时，可在 Edge 下载列表中打开该项的“…”菜单，选择“保留”；若还有确认页面，再选择“显示更多 → 仍然保留”（名称可能因版本不同）。
 3. 若提示明确检测到病毒或恶意软件，不要按普通信誉提示处理，请记录检测名称并反馈。
 
@@ -329,14 +329,14 @@ MADE FOR YOUR PHONE
 
 | 系统 | 下载 |
 | :--- | :--- |
-| **Windows**<br><sub>v0.61.0</sub> | [![安装版 · x64](assets/download-exe.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-Setup-windows-x64-native-v0.61.0.exe)<br>[![便携版 · x64](assets/download-zip.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-windows-x64-native-v0.61.0.zip) |
+| **Windows**<br><sub>v0.62.0</sub> | [![安装版 · x64](assets/download-exe.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.62.0/Jote-Setup-windows-x64-native-v0.62.0.exe)<br>[![便携版 · x64](assets/download-zip.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.62.0/Jote-windows-x64-native-v0.62.0.zip) |
 | **macOS**<br><sub>v0.61.0</sub> | [![DMG · Apple Silicon](assets/download-dmg.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-Setup-macos-arm64-native-v0.61.0.dmg) |
 | **Linux**<br><sub>v0.61.0</sub> | [![DEB · Debian 13 x64](assets/download-deb.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-linux-debian-ubuntu-x64-v0.61.0.deb)<br>[![RPM · Fedora 45 x64](assets/download-rpm.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-linux-fedora45-x64-v0.61.0.rpm) |
 | **Android**<br><sub>v0.34.1</sub> | [![APK · arm64-v8a (Android 8.0+)](assets/download-apk.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/Jote-android-arm64-v8a-v0.34.1.apk) |
 
 <!-- /jote-download-table -->
 
-[Windows SHA-256](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/SHA256SUMS.txt) · [Android SHA-256](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/SHA256SUMS.txt)
+[Windows SHA-256](https://github.com/starrynt/j-markdown-editor/releases/download/v0.62.0/SHA256SUMS.txt) · [Android SHA-256](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/SHA256SUMS.txt)
 
 ---
 
@@ -580,7 +580,7 @@ See the downloads above for supported desktop systems. The Android edition requi
 
 Edge SmartScreen shows a download reputation warning. The current installer and portable package lack trusted code signing, and a new release may have limited download reputation.
 
-1. Download from this repository’s GitHub Releases and check the [SHA-256 checksum list](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/SHA256SUMS.txt). A match confirms that the file matches the release artifact.
+1. Download from this repository’s GitHub Releases and check the [SHA-256 checksum list](https://github.com/starrynt/j-markdown-editor/releases/download/v0.62.0/SHA256SUMS.txt). A match confirms that the file matches the release artifact.
 2. Once you have verified the source and chosen to proceed, open the download's menu in Edge and select Keep. If prompted again, select Show more, then Keep anyway. Labels may vary by version.
 3. If the browser reports a malware detection, note the detection name and report it.
 
@@ -672,13 +672,13 @@ The APK requires an arm64 device. The app initially supports documents up to 4 M
 
 | OS | Download |
 | :--- | :--- |
-| **Windows**<br><sub>v0.61.0</sub> | [![Installer · x64](assets/download-exe.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-Setup-windows-x64-native-v0.61.0.exe)<br>[![Portable · x64](assets/download-zip.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-windows-x64-native-v0.61.0.zip) |
+| **Windows**<br><sub>v0.62.0</sub> | [![Installer · x64](assets/download-exe.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.62.0/Jote-Setup-windows-x64-native-v0.62.0.exe)<br>[![Portable · x64](assets/download-zip.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.62.0/Jote-windows-x64-native-v0.62.0.zip) |
 | **macOS**<br><sub>v0.61.0</sub> | [![DMG · Apple Silicon](assets/download-dmg.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-Setup-macos-arm64-native-v0.61.0.dmg) |
 | **Linux**<br><sub>v0.61.0</sub> | [![DEB · Debian 13 x64](assets/download-deb.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-linux-debian-ubuntu-x64-v0.61.0.deb)<br>[![RPM · Fedora 45 x64](assets/download-rpm.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-linux-fedora45-x64-v0.61.0.rpm) |
 | **Android**<br><sub>v0.34.1</sub> | [![APK · arm64-v8a (Android 8.0+)](assets/download-apk.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/Jote-android-arm64-v8a-v0.34.1.apk) |
 
 <!-- /jote-download-table -->
 
-[Windows SHA-256](https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/SHA256SUMS.txt) · [Android SHA-256](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/SHA256SUMS.txt)
+[Windows SHA-256](https://github.com/starrynt/j-markdown-editor/releases/download/v0.62.0/SHA256SUMS.txt) · [Android SHA-256](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/SHA256SUMS.txt)
 
-<!-- jmarkdown-readme:{"downloads":{"android":{"files":[{"name":"Jote-android-arm64-v8a-v0.34.1.apk","sha256":"fa38e355f852da80b587db05844665bb163080ceafb18a145960861343dabd24","url":"https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/Jote-android-arm64-v8a-v0.34.1.apk"}],"version":"0.34.1"},"windows":{"files":[{"name":"Jote-Setup-windows-x64-native-v0.61.0.exe","sha256":"6c7603d93f01763b7d46e580c2a1f73d3753081703a961e9872d833151f8e093","url":"https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-Setup-windows-x64-native-v0.61.0.exe"},{"name":"Jote-windows-x64-native-v0.61.0.zip","sha256":"9ae5e5bfe0a0e04b05c62afed5491482e219cee2ddd3f5fa545b5ab31838f9eb","url":"https://github.com/starrynt/j-markdown-editor/releases/download/v0.61.0/Jote-windows-x64-native-v0.61.0.zip"}],"version":"0.61.0"}},"schema":1} -->
+<!-- jmarkdown-readme:{"downloads":{"android":{"files":[{"name":"Jote-android-arm64-v8a-v0.34.1.apk","sha256":"fa38e355f852da80b587db05844665bb163080ceafb18a145960861343dabd24","url":"https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/Jote-android-arm64-v8a-v0.34.1.apk"}],"version":"0.34.1"},"windows":{"files":[{"name":"Jote-Setup-windows-x64-native-v0.62.0.exe","sha256":"bd042c3f041ebf05c8ffa0dc673e6f88fe1ca9f91bfd0dd6316a7fc6a215bdca","url":"https://github.com/starrynt/j-markdown-editor/releases/download/v0.62.0/Jote-Setup-windows-x64-native-v0.62.0.exe"},{"name":"Jote-windows-x64-native-v0.62.0.zip","sha256":"b98914c6a54e9277f6cc998307204d82e6c79bc9b48c068dc51ce8f97bd358fd","url":"https://github.com/starrynt/j-markdown-editor/releases/download/v0.62.0/Jote-windows-x64-native-v0.62.0.zip"}],"version":"0.62.0"}},"schema":1} -->
