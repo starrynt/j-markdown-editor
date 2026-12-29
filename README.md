@@ -331,7 +331,7 @@ MADE FOR YOUR PHONE
 | :--- | :--- |
 | **Windows**<br><sub>v0.64.0</sub> | [![安装版 · x64](assets/download-exe.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.64.0/Jote-Setup-windows-x64-native-v0.64.0.exe)<br>[![便携版 · x64](assets/download-zip.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.64.0/Jote-windows-x64-native-v0.64.0.zip) |
 | **macOS**<br><sub>v0.64.0</sub> | [![DMG · Apple Silicon](assets/download-dmg.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.64.0/Jote-Setup-macos-arm64-native-v0.64.0.dmg) |
-| **Linux**<br><sub>v0.63.0</sub> | [![DEB · Debian 13 x64](assets/download-deb.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.63.0/Jote-linux-debian-ubuntu-x64-v0.63.0.deb)<br>[![RPM · Fedora 45 x64](assets/download-rpm.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.63.0/Jote-linux-fedora45-x64-v0.63.0.rpm) |
+| **Linux**<br><sub>v0.64.0</sub> | [![DEB · Debian 13 x64](assets/download-deb.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.64.0/Jote-linux-debian-ubuntu-x64-v0.64.0.deb)<br>[![RPM · Fedora 45 x64](assets/download-rpm.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.64.0/Jote-linux-fedora45-x64-v0.64.0.rpm) |
 | **Android**<br><sub>v0.34.1</sub> | [![APK · arm64-v8a (Android 8.0+)](assets/download-apk.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/Jote-android-arm64-v8a-v0.34.1.apk) |
 
 <!-- /jote-download-table -->
@@ -674,7 +674,7 @@ The APK requires an arm64 device. The app initially supports documents up to 4 M
 | :--- | :--- |
 | **Windows**<br><sub>v0.64.0</sub> | [![Installer · x64](assets/download-exe.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.64.0/Jote-Setup-windows-x64-native-v0.64.0.exe)<br>[![Portable · x64](assets/download-zip.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.64.0/Jote-windows-x64-native-v0.64.0.zip) |
 | **macOS**<br><sub>v0.64.0</sub> | [![DMG · Apple Silicon](assets/download-dmg.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.64.0/Jote-Setup-macos-arm64-native-v0.64.0.dmg) |
-| **Linux**<br><sub>v0.63.0</sub> | [![DEB · Debian 13 x64](assets/download-deb.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.63.0/Jote-linux-debian-ubuntu-x64-v0.63.0.deb)<br>[![RPM · Fedora 45 x64](assets/download-rpm.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.63.0/Jote-linux-fedora45-x64-v0.63.0.rpm) |
+| **Linux**<br><sub>v0.64.0</sub> | [![DEB · Debian 13 x64](assets/download-deb.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.64.0/Jote-linux-debian-ubuntu-x64-v0.64.0.deb)<br>[![RPM · Fedora 45 x64](assets/download-rpm.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/v0.64.0/Jote-linux-fedora45-x64-v0.64.0.rpm) |
 | **Android**<br><sub>v0.34.1</sub> | [![APK · arm64-v8a (Android 8.0+)](assets/download-apk.svg)](https://github.com/starrynt/j-markdown-editor/releases/download/android-v0.34.1/Jote-android-arm64-v8a-v0.34.1.apk) |
 
 <!-- /jote-download-table -->
