@@ -1,22 +1,19 @@
 <a name="readme-zh"></a>
 
-<p align="center" class="brand-logo"><img src="assets/app-desktop.png" width="116" height="116" alt="Jote 桌面图标" /></p>
+[简体中文](#readme-zh) · [English](#readme-en)
 
-<h1 align="center" class="brand-title">Jote</h1>
+<p align="center"><img src="assets/app-desktop.png" width="64" height="64" alt="Jote"></p>
 
-<p align="center" class="brand-lead"><strong>所见即所得的高性能原生 Markdown 编辑器</strong></p>
+<h1 align="center">Jote</h1>
 
-<p align="center" class="brand-tagline">正文、源码、脑图，自由切换。</p>
+<p align="center">**一站式 Markdown 知识工作台** 写作、阅读、知识整理、任务管理、AI 协作与成果输出。</p>
 
-<p align="center" class="brand-language"><strong>简体中文</strong> · <a href="#readme-en">English</a></p>
+[**↓ 下载**](#下载) · [反馈](https://github.com/starrynt/j-markdown-editor/issues)
 
-<p align="center" class="brand-meta"><a href="https://markdown.wenlj.cn/">官网</a> · <a href="https://github.com/starrynt/j-markdown-editor/issues">反馈 ↗</a> <span aria-hidden="true">
-
-<p align="center" class="brand-download"><a href="#下载" aria-label="下载 Jote"><img src="assets/download-jote-gray-zh.svg" width="288" height="72" alt="下载 Jote · Windows · macOS · Linux · Android" /></a></p>
-
-<div align="center">
-
-<img src="assets/jote-hero.webp" alt="Jote 桌面编辑器" width="960" height="629">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/jote-065-workspace-hero.webp">
+  <img src="assets/jote-065-workspace-hero.webp" alt="Jote 知识工作台" width="960">
+</picture>
 
 Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无需账号，打开就写
 
@@ -24,18 +21,20 @@ Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无�
 
 ## 原生性能，长文档也流畅。
 
-| **C++ / Qt** | **100 万+** | **≈ 38 MB** |
+桌面与移动端功能范围不同；以下为桌面版 0.65.0 的功能概览。Android 版功能详见独立页面。
+
+| **C++ / Qt** | **100 万+** | **≈ 43 MB** |
 | :--- | :--- | :--- |
 | 原生桌面性能 | 超长文档照常编辑 | 便携版依然小巧 |
 | 编辑与渲染直接运行在本机。 | 按需加载，输入、滚动与查找保持响应。 | 体积小巧，公式与图表离线可用。 |
 
-<p align="center"><img src="assets/jote-performance-zh.webp" alt="Ubuntu 24.04：100 万行 Markdown 的四项编辑器检查均通过" width="960" height="323"></p>
-
-<sub>Ubuntu 24.04 上实测 100 万行生成文档：打开与局部编辑、跨缓存滚动、跳转和键盘导航、列表续行对齐。不是跨设备速度承诺。</sub>
+![官网功能示意](assets/long-document.png)
 
 02 / EDIT WHAT YOU SEE
 
 ## 直接编辑，自然成稿。
+
+![官网功能示意](assets/editing.png)
 
 `### 所见即所得`
 
@@ -43,7 +42,7 @@ Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无�
 
 切换模式保留光标，继续编辑不迷路。
 
-<p align="center"><img src="assets/jote-source-comparison.webp" alt="同一份文档的正文和 Markdown 源码分栏" width="960" height="629"></p>
+![官网功能示意](assets/split-panes.png)
 
 `### 像代码编辑器一样分栏`
 
@@ -51,9 +50,7 @@ Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无�
 
 分栏对照文档，光标与滚动同步。
 
-<p align="center"><img src="assets/jote-split-panes.webp" alt="Jote 分栏显示两个文档" width="960" height="629"></p>
-
-<sub>左侧是写作草稿，右侧是项目提纲。</sub>
+![官网功能示意](assets/table-editing.png)
 
 `### 行列级快速编辑`
 
@@ -61,37 +58,55 @@ Windows · macOS · Linux · Android ／ 本地文件，标准 Markdown ／ 无�
 
 点击录入，快捷增删行列、调整对齐。
 
-<p align="center"><img src="assets/jote-table-tools.webp" alt="正文表格上方的行列和对齐工具" width="960" height="629"></p>
-
 03 / DOCUMENT MIND MAP · 桌面版
 
 ## 用脑图，整理文章结构。
 
 标题自动生成脑图，拖动节点即可整理章节。正文与脑图共用一份 Markdown。
 
-<p align="center"><img src="assets/jote-document-mindmap.webp" alt="Jote 按标题生成的文档脑图" width="960" height="629"></p>
+![官网功能示意](assets/document-mindmap.png)
 
 卡片 / 最小模式 · 章节拖拽 · 键盘构思 · 大纲同步
 
 文档脑图用于整理章节；Mermaid 思维导图属于正文图表。
 
-04 / FORMULAS & DIAGRAMS
+04 / KNOWLEDGE & TASKS
+
+## 整理知识，推进任务。
+
+<img src="assets/jote-065-workspace-board.webp" alt="Jote 任务看板" width="100%">
+
+Windows 0.65.0 实际界面，任务卡片的优先级、标签、截止日期及完成状态。
+
+### 任务看板
+
+把 Markdown 章节和任务转为卡片，排序、筛选、归档及跟踪完成进度。
+
+- 同一份 Markdown 支持编辑、脑图与看板视图。
+- 便笺支持颜色、自动保存、搜索、日历与时间轴视图。
+- 独立工作区与灵活分栏，让不同项目拥有自己的工作环境。
+
+05 / FORMULAS & DIAGRAMS
 
 ## 公式与图表，边写边看。
 
 LaTeX 独立编辑器
 
+<img src="assets/jote-065-workspace-formula.webp" alt="Jote 0.65 公式编辑器" width="100%">
+
+Windows 0.65.0 实际界面，示例公式与实时预览。
+
 ### 直观编辑公式
 
-编辑公式结构，源码与预览实时同步。
+搜索符号与公式模板，插入后直接填写占位内容，源码与预览同步。
 
-搜索与收藏 · 最近使用 · Tab 占位导航
-
-<img src="assets/jote-formula-illustration.webp" alt="Jote 的 LaTeX 公式" width="772" height="572">
-
-<sub>左侧是 LaTeX 源码，右侧是渲染后的公式。</sub>
+搜索与收藏 · 最近使用 · 模板与占位输入
 
 Mermaid 独立编辑器
+
+<img src="assets/jote-mermaid-illustration.webp" alt="Jote 的 Mermaid 流程图" width="100%">
+
+早期 Jote 实际界面 · 功能示意
 
 ### 轻松绘制图表
 
@@ -99,19 +114,15 @@ Mermaid 独立编辑器
 
 源码高亮与补全 · 实时预览 · 滚轮直接缩放
 
-<img src="assets/jote-mermaid-illustration.webp" alt="Jote 的 Mermaid 流程图" width="772" height="572">
-
-<sub>左侧是 Mermaid 源码，右侧是流程图预览与缩放按钮。</sub>
-
-<img src="assets/jote-mindmap-illustration.webp" alt="Jote 的 Mermaid 思维导图编辑器" width="772" height="572">
-
-Mermaid 思维导图实拍（图表编辑） · Tab 新增子项，Enter 新增同级项，F2 改名
-
 可视化操作因图种而异，复杂内容可编辑源码。
 
-05 / WRITE WITH AI · 桌面版
+06 / WRITE WITH AI · 桌面版
 
 ## 在文档旁讨论，在光标处试改。
+
+<img src="assets/jote-ai-revision-zh.webp" alt="Jote 的选区改写预览和保留、还原操作" width="100%">
+
+早期 Jote 实际界面。使用本地演示回复展示选区改写流程，未调用在线模型。
 
 ### 先看结果，再决定保留
 
@@ -121,16 +132,21 @@ Mermaid 思维导图实拍（图表编辑） · Tab 新增子项，Enter 新增�
 - 自由配置模型，支持图片消息。
 - 读取文档与执行操作需经批准。
 - 可连接搜索服务，获取参考来源。
+- 翻译、润色、摘要与解释；支持词典和生词记录。
 
-<p align="center"><img src="assets/jote-ai-revision-zh.webp" alt="Jote 的选区改写预览和保留、还原操作" width="960" height="480"></p>
+### 本机 Agent 协作
 
-<sub>Jote 实际界面。使用本地演示回复展示选区改写流程，未调用在线模型。</sub>
+默认关闭的本机 CLI / MCP 接入，按文档授权，支持任务卡片、状态和对话；敏感操作需要确认。
 
 AI 需自行配置模型，费用与能力由服务商决定。
 
 YOUR FILES / YOUR CLOUD
 
 ## 本地与云端，一处管理。
+
+<img src="assets/jote-cloud-workspace-zh.webp" alt="Jote 云盘工作区的文件树、文件状态及正在编辑的文档" width="100%">
+
+早期 Jote 实际界面。示例云盘使用本地测试服务与演示文件，不含真实账号或个人资料。
 
 ### 连接你已有的存储
 
@@ -141,13 +157,41 @@ YOUR FILES / YOUR CLOUD
 - 缓存、离线与云端模式分别设置。
 - 同步异常保留本机修改，文件状态清晰可见。
 
-<p align="center"><img src="assets/jote-cloud-workspace-zh.webp" alt="Jote 云盘工作区的文件树、文件状态及正在编辑的文档" width="960" height="596"></p>
-
-<sub>Jote 实际界面。示例云盘使用本地测试服务与演示文件，不含真实账号或个人资料。</sub>
-
 需自有账号或共享权限；离线使用会下载所选内容。
 
-06 / YOUR WORKFLOW
+07 / READ & PUBLISH
+
+## 专注阅读，自在交付。
+
+`阅读模式`
+
+### 适合长文的阅读空间
+
+自动宽度、专注阅读、连续阅读与独立分栏。
+
+`打印预览`
+
+### 分页与连续预览
+
+单页、双页、连续滚动、缩放和页面总览。
+
+`布局与工作区`
+
+### 按自己的习惯工作
+
+灵活停靠工具栏、侧栏和布局管理；不同工作区互不影响。
+
+`导出与交付`
+
+### 从 Markdown 到成品
+
+导出 PDF、Word、HTML；标准 Markdown 文件仍可自由使用。
+
+<img src="assets/jote-065-workspace-reading.webp" alt="Jote 打印预览" width="100%">
+
+Windows 0.65.0 实际界面，双页打印预览与悬浮工具栏。
+
+08 / YOUR WORKFLOW
 
 ## 从整理资料，到交付成稿。
 
@@ -163,10 +207,6 @@ YOUR FILES / YOUR CLOUD
 
 调整字体、颜色与留白，保存自己的风格。
 
-<img src="assets/jote-theme-illustration.webp" alt="Jote 文档风格编辑器" width="772" height="572">
-
-<sub>「简洁默认」的字体、颜色设置，右侧实时预览。</sub>
-
 `Ctrl / Shift 多选`
 
 ### 把文件一起整理
@@ -178,6 +218,10 @@ YOUR FILES / YOUR CLOUD
 ### 细节仍由你控制
 
 查找替换、行号与章节折叠，细节随你掌控。
+
+<img src="assets/jote-theme-illustration.webp" alt="Jote 文档风格编辑器" width="100%">
+
+早期 Jote 实际界面 · 功能示意
 
 08 / README
 
@@ -273,7 +317,7 @@ YOUR FILES / YOUR CLOUD
 
 YOUR MARKDOWN · ON ANDROID
 
-### 灵感在手边，Markdown 随身写。
+### 灵感在手边，<br>Markdown 随身写。
 
 用手机继续写你的笔记。直接编辑成稿，也能切回源码；本地文件和自己的云盘，都在同一个资源管理器里。
 
@@ -281,13 +325,13 @@ YOUR MARKDOWN · ON ANDROID
 
 Android 8.0 及以上 · 建议保持 Android System WebView 最新
 
-<img src="assets/jote-android-editor.webp" alt="Jote Android 正文编辑界面" width="320" height="712">
+<img src="assets/android-editor.webp" alt="安卓浅色主题实机界面：任务列表、提示块、公式和代码在正文中渲染" width="320">
 
 实际应用界面 · 浅色主题
 
 MADE FOR YOUR PHONE
 
-## 阅读轻一些，编辑顺一些。
+## 阅读轻一些，<br>编辑顺一些。
 
 01 / 原位编辑
 
@@ -321,8 +365,6 @@ MADE FOR YOUR PHONE
 
 [阅读隐私说明 →](https://markdown.wenlj.cn/privacy.html)
 
-</div>
-
 ## 下载
 
 <!-- jote-download-table:zh -->
@@ -340,26 +382,22 @@ MADE FOR YOUR PHONE
 
 ---
 
-
 <a name="readme-en"></a>
 
-<p align="center" class="brand-logo"><img src="assets/app-desktop.png" width="116" height="116" alt="Jote 桌面图标" /></p>
+[简体中文](#readme-zh) · [English](#readme-en)
 
-<h1 align="center" class="brand-title">Jote</h1>
+<p align="center"><img src="assets/app-desktop.png" width="64" height="64" alt="Jote"></p>
 
-<p align="center" class="brand-lead"><strong>A fast, native WYSIWYG Markdown editor.</strong></p>
+<h1 align="center">Jote</h1>
 
-<p align="center" class="brand-tagline">Switch between rich text, source, and mind maps.</p>
+<p align="center">**Your all-in-one Markdown workspace** Write, read, organize knowledge, manage tasks, collaborate with AI and share finished work.</p>
 
-<p align="center" class="brand-language"><a href="#readme-zh">简体中文</a> · <strong>English</strong></p>
+[**↓ Download**](#downloads) · [Feedback](https://github.com/starrynt/j-markdown-editor/issues)
 
-<p align="center" class="brand-meta"><a href="https://markdown.wenlj.cn/">Website</a> · <a href="https://github.com/starrynt/j-markdown-editor/issues">Feedback ↗</a> <span aria-hidden="true">
-
-<p align="center" class="brand-download"><a href="#downloads" aria-label="Download Jote"><img src="assets/download-jote-gray-en.svg" width="288" height="72" alt="Download Jote · Windows · macOS · Linux · Android" /></a></p>
-
-<div align="center">
-
-<img src="assets/jote-hero.webp" alt="Jote desktop editor" width="960" height="629">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/jote-065-workspace-hero.webp">
+  <img src="assets/jote-065-workspace-hero.webp" alt="Jote Markdown workspace" width="960">
+</picture>
 
 Windows · macOS · Linux · Android ／ Local files, standard Markdown ／ Start writing without an account
 
@@ -367,18 +405,20 @@ Windows · macOS · Linux · Android ／ Local files, standard Markdown ／ Star
 
 ## Native performance. Smooth with long documents.
 
-| **C++ / Qt** | **1 million+** | **≈ 38 MB** |
+Desktop and mobile capabilities differ. This is an overview of desktop 0.65.0; see the Android page for its features.
+
+| **C++ / Qt** | **1 million+** | **≈ 43 MB** |
 | :--- | :--- | :--- |
 | Native desktop performance | Edit very large documents | Compact portable edition |
 | Editing and rendering run on your device. | On-demand loading keeps typing, scrolling, and search responsive. | Formulas and diagrams work offline in a compact package. |
 
-<p align="center"><img src="assets/jote-performance-en.webp" alt="Ubuntu 24.04: four editor checks passed on one million lines of Markdown" width="960" height="323"></p>
-
-<sub>Verified on a generated one-million-line document on Ubuntu 24.04: opening and editing, scrolling across caches, jump and keyboard navigation, and list alignment. Results are not a performance guarantee.</sub>
+![Feature illustration](assets/en-long-document.png)
 
 02 / EDIT WHAT YOU SEE
 
-## Edit in place. See the result as you write.
+## Edit in place and see the result as you write.
+
+![Feature illustration](assets/en-editing.png)
 
 `### WYSIWYG`
 
@@ -386,7 +426,7 @@ Windows · macOS · Linux · Android ／ Local files, standard Markdown ／ Star
 
 Your cursor stays where you left it when switching modes.
 
-<p align="center"><img src="assets/jote-source-comparison.webp" alt="The same document in rendered and source panes" width="960" height="629"></p>
+![Feature illustration](assets/en-split-panes.png)
 
 `### Split panes like a code editor`
 
@@ -394,9 +434,7 @@ Your cursor stays where you left it when switching modes.
 
 Compare documents in split panes with synchronized cursors and scrolling.
 
-<p align="center"><img src="assets/jote-split-panes.webp" alt="Two documents in Jote split panes" width="960" height="629"></p>
-
-<sub>Draft and outline open side by side.</sub>
+![Feature illustration](assets/en-table-editing.png)
 
 `### Quick row and column editing`
 
@@ -404,37 +442,55 @@ Compare documents in split panes with synchronized cursors and scrolling.
 
 Click a cell to type, and use shortcuts to add, delete, or align rows and columns.
 
-<p align="center"><img src="assets/jote-table-tools.webp" alt="The table toolbar displayed above a Markdown table" width="960" height="629"></p>
-
 03 / DOCUMENT MIND MAP · DESKTOP
 
 ## Use mind maps to organize your writing.
 
 Headings generate a mind map. Drag nodes to rearrange sections. Both views edit the same Markdown document.
 
-<p align="center"><img src="assets/jote-document-mindmap.webp" alt="Jote document map generated from headings" width="960" height="629"></p>
+![Feature illustration](assets/en-document-mindmap.png)
 
 Card and minimal modes · Drag sections · Keyboard navigation · Outline sync
 
 Document mind maps organize sections. Mermaid mind maps are diagrams embedded in the text.
 
-04 / FORMULAS & DIAGRAMS
+04 / KNOWLEDGE & TASKS
 
-## Formulas and diagrams, with a live preview.
+## Organize ideas and move work forward.
+
+<img src="assets/jote-065-workspace-board.webp" alt="Jote task board" width="100%">
+
+Actual Windows 0.65.0 task cards with priority, labels, due dates and completion status.
+
+### Task board
+
+Turn Markdown sections and tasks into cards; sort, filter, archive and track progress.
+
+- Use editor, mind map and board views of the same Markdown file.
+- Sticky notes support colors, autosave, search, calendar and timeline views.
+- Independent workspaces and flexible splits give each project its own environment.
+
+05 / FORMULAS & DIAGRAMS
+
+## Edit formulas and diagrams with a live preview.
 
 Dedicated LaTeX Editor
 
+<img src="assets/jote-065-workspace-formula.webp" alt="Jote 0.65 formula editor" width="100%">
+
+Actual Windows 0.65.0 interface showing a sample formula and live preview.
+
 ### Edit formulas visually
 
-Edit formula structures with synchronized source and preview.
+Search symbols and formula templates, fill placeholders directly, and keep source and preview in sync.
 
-Search and favorites · Recently used · Tab through placeholders
-
-<img src="assets/jote-formula-illustration.webp" alt="LaTeX equations in Jote" width="772" height="572">
-
-<sub>LaTeX source on the left; the rendered formula on the right.</sub>
+Search and favorites · Recently used · Templates and placeholder entry
 
 Dedicated Mermaid Editor
+
+<img src="assets/jote-mermaid-illustration.webp" alt="A Mermaid flowchart in Jote" width="100%">
+
+Earlier Jote interface · Feature illustration
 
 ### Create diagrams
 
@@ -442,19 +498,15 @@ Start with templates, rename nodes, connect them, and work with the keyboard.
 
 Source highlighting and completion · Live preview · Scroll to zoom
 
-<img src="assets/jote-mermaid-illustration.webp" alt="A Mermaid flowchart in Jote" width="772" height="572">
+Visual editing controls vary by diagram type; edit source for more complex content.
 
-<sub>Mermaid source on the left; the diagram and zoom controls on the right.</sub>
+06 / WRITE WITH AI · DESKTOP
 
-<img src="assets/jote-mindmap-illustration.webp" alt="The Mermaid mind map editor in Jote" width="772" height="572">
+## Discuss drafts and preview changes at the cursor.
 
-Mermaid mind map screenshot · Tab adds a child, Enter adds a sibling, F2 renames
+<img src="assets/jote-ai-revision-en.webp" alt="Jote's selection-revision preview with keep and revert controls" width="100%">
 
-Visual editing varies by diagram type. Edit complex content in source view.
-
-05 / WRITE WITH AI · DESKTOP
-
-## Discuss drafts alongside your document. Preview changes at the cursor.
+Earlier Jote interface demonstrating revision with a local sample response; no online model was called.
 
 ### Review the result before keeping it
 
@@ -464,16 +516,21 @@ Select text and press `Ctrl` + `J` to preview a revision. Keep it, revert it, or
 - Configure your own model and send image messages.
 - Reading documents and performing actions require approval.
 - Connect a search service to retrieve references.
+- Translate, polish, summarize and explain; dictionary and vocabulary notes are available.
 
-<p align="center"><img src="assets/jote-ai-revision-en.webp" alt="Jote&#x27;s selection-revision preview with keep and revert controls" width="960" height="480"></p>
+### Local agent collaboration
 
-<sub>Actual Jote interface. A local demo response shows the selection-revision workflow; no online model was called.</sub>
+Opt-in local CLI / MCP access with document-scoped authorization, task cards, status and conversation; sensitive operations require confirmation.
 
 AI requires a model you configure. Pricing and capabilities depend on your provider.
 
 YOUR FILES / YOUR CLOUD
 
-## Local and cloud files, managed together.
+## Manage local and cloud files in one place.
+
+<img src="assets/jote-cloud-workspace-en.webp" alt="Jote's cloud workspace with the file tree, state icons, and open document" width="100%">
+
+Earlier Jote interface demonstrating cloud files using a local test service; no real accounts or personal information.
 
 ### Connect your existing storage
 
@@ -484,13 +541,41 @@ Manage Nextcloud, WebDAV, SMB, and local files in one place.
 - Configure cached, offline, and cloud-only modes separately.
 - Sync issues preserve local changes and display file status.
 
-<p align="center"><img src="assets/jote-cloud-workspace-en.webp" alt="Jote&#x27;s cloud workspace with the file tree, state icons, and open document" width="960" height="596"></p>
-
-<sub>Actual Jote interface. The example uses a local test service and sample files, not a real account or personal data.</sub>
-
 An account or share permission is required. Offline mode downloads selected content.
 
-06 / YOUR WORKFLOW
+07 / READ & PUBLISH
+
+## Focus on reading. Deliver in the format you need.
+
+`Reading mode`
+
+### A workspace for long reads
+
+Automatic width, focused reading, continuous reading and independent panes.
+
+`Print preview`
+
+### Paged and continuous preview
+
+Single or double pages, continuous scrolling, zoom and page overview.
+
+`Layout and workspaces`
+
+### Work your way
+
+Flexible toolbar docking, sidebars and layout management; workspaces stay independent.
+
+`Export and share`
+
+### From Markdown to finished work
+
+Export to PDF, Word or HTML while keeping standard Markdown files.
+
+<img src="assets/jote-065-workspace-reading.webp" alt="Jote print preview" width="100%">
+
+Actual Windows 0.65.0 two-page print preview and floating toolbar.
+
+08 / YOUR WORKFLOW
 
 ## From collecting references to delivering finished work.
 
@@ -506,10 +591,6 @@ Export to PDF, Word, or a self-contained HTML file.
 
 Set fonts, colors, and margins, and save your own styles.
 
-<img src="assets/jote-theme-illustration.webp" alt="Jote document style editor" width="772" height="572">
-
-<sub>Default style: font, color, and live preview.</sub>
-
 `Ctrl / Shift to select multiple files`
 
 ### Organize files in batches
@@ -521,6 +602,10 @@ Manage several folders, apply batch actions, and filter files quickly.
 ### Control the details
 
 Find and replace, show line numbers, and fold sections.
+
+<img src="assets/jote-theme-illustration.webp" alt="Jote document style editor" width="100%">
+
+Earlier Jote interface · Feature illustration
 
 08 / README
 
@@ -616,7 +701,7 @@ Check your device settings and [Microsoft's current guidance](https://support.mi
 
 YOUR MARKDOWN · ON ANDROID
 
-### Capture ideas on the go. Take Markdown with you.
+### Capture ideas on the go.<br>Take Markdown with you.
 
 Keep working on your notes on your phone. Edit rendered text or switch to source. Browse local files and cloud storage in one explorer.
 
@@ -624,13 +709,13 @@ WYSIWYG · Formulas / Mermaid · WebDAV / Nextcloud · SMB network shares · Thr
 
 Android 8.0 or later · Keep Android System WebView up to date
 
-<img src="assets/jote-android-editor.webp" alt="Jote Android editor" width="320" height="712">
+<img src="assets/en-android-editor.svg" alt="Android editor illustration showing tasks, callouts, formulas, and code in light mode" width="320">
 
-Android editor screenshot
+Editor illustration · Light theme
 
 MADE FOR YOUR PHONE
 
-## Easy to read. Easy to edit.
+## Easy to read.<br>Easy to edit.
 
 01 / IN-PLACE EDITING
 
@@ -663,8 +748,6 @@ The Android app focuses on mobile reading and editing. Desktop AI, document mind
 The APK requires an arm64 device. The app initially supports documents up to 4 MiB. Folder operations depend on system provider or server capabilities. Initial installs and updates use the same signature. Edits are written to the file or cache before an update.
 
 [Read the privacy notice →](https://markdown.wenlj.cn/privacy.html?lang=en)
-
-</div>
 
 ## Downloads
 

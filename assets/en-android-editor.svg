@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 1200" width="540" height="1200" role="img" aria-labelledby="title description">
+  <title id="title">Android editor illustration</title>
+  <desc id="description">An English sample document rendered in light mode with an alert, a task, a formula, a code block, and a footnote.</desc>
+  <rect width="540" height="1200" fill="#fff"/>
+  <path fill="#f3f5f3" d="M0 0h540v100H0zm0 1107h540v67H0z"/>
+  <g fill="#20342e" font-family="'Segoe UI',sans-serif">
+    <text x="27" y="28" font-size="19">9:41</text>
+    <text x="63" y="62" font-size="21">mobile-notes.md</text>
+    <text x="63" y="83" font-size="14" fill="#66746c">UTF-8 · Local draft</text>
+    <text x="27" y="154" font-size="33" font-weight="700">Markdown on the go</text>
+    <rect x="27" y="194" width="73" height="28" rx="4" fill="#feefad"/>
+    <text x="31" y="214" font-size="19">Highlight</text><text x="113" y="214" font-size="19"><tspan font-weight="700">Bold</tspan><tspan>, Emoji and footnotes</tspan><tspan baseline-shift="super" font-size="12">1</tspan></text>
+    <rect x="27" y="245" width="486" height="100" rx="7" fill="#e8f2f8"/>
+    <path d="M30 249v92" stroke="#2583b4" stroke-width="5" stroke-linecap="round"/>
+    <text x="48" y="282" fill="#1c729d" font-size="20" font-weight="700">ⓘ NOTE</text>
+    <text x="48" y="321" font-size="21">Keep the idea with your notes.</text>
+    <rect x="34" y="386" width="16" height="16" rx="2" fill="none" stroke="#516358" stroke-width="2"/>
+    <text x="69" y="402" font-size="21">Check the draft</text>
+    <text x="71" y="463" font-size="20">◦  Nested item</text>
+    <text x="27" y="507" font-family="Georgia,serif" font-style="italic" font-size="22">x<tspan baseline-shift="super" font-size="14">2</tspan> + 1</text>
+    <rect x="27" y="535" width="486" height="68" rx="8" fill="#f0f4f1"/>
+    <text x="45" y="576" font-family="Consolas,monospace" font-size="20"><tspan fill="#823d9c">const int</tspan> value = <tspan fill="#95571b">42</tspan>;</text>
+    <rect x="27" y="622" width="486" height="68" rx="9" fill="#fff" stroke="#dce5e0"/>
+    <text x="45" y="664" font-size="21"><tspan text-decoration="underline">Underline</tspan> and H<tspan baseline-shift="sub" font-size="14">2</tspan>O</text>
+    <path d="M27 720h486" fill="none" stroke="#dce5e0"/>
+    <text x="27" y="759" font-size="19" fill="#406854">1 ↩</text>
+    <text x="54" y="789" font-size="20">An example footnote.</text>
+    <text x="25" y="1149" fill="#406854" font-size="24" word-spacing="19">↶ ↷ B <tspan font-style="italic">I</tspan> H ☑ ☷ ⋯</text>
+  </g>
+  <g stroke="#406854" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" fill="none">
+    <path d="m37 55-8 8 8 8m347-16h13m-6 0v16m-7 0h13m41-17h19l5 5v15h-24zm5 0v7h12v-7m-11 20v-7h12v7"/>
+    <circle cx="507" cy="55" r="1"/><circle cx="507" cy="63" r="1"/><circle cx="507" cy="71" r="1"/>
+  </g>
+  <rect x="203" y="1182" width="134" height="4" rx="2" fill="#22342d"/>
+</svg>
